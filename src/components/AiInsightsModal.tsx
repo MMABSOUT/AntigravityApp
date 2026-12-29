@@ -22,7 +22,7 @@ import { buildAnonymizedStatsPayload, type InsightCard } from '../engine/insight
 const SESSION_KEY_NAME = 'antigravity_eda_gemini_key';
 
 const MODEL_OPTIONS = [
-  { id: 'gemini-2.5-flash', label: 'Gemini 2.5 Flash (Recommended)' },
+  { id: 'gemini-3.5-flash-lite', label: 'Gemini 3.5 Flash Lite (Recommended)' },
   { id: 'gemini-2.0-flash', label: 'Gemini 2.0 Flash' },
 ];
 
