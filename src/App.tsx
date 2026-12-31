@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AlertCircle, CheckCircle2, Loader2, X } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import type {
   ColumnType,
   DatasetMetadata,
@@ -536,6 +537,7 @@ export function App() {
           </button>
         </div>
       )}
+      <SpeedInsights />
     </AppShell>
   );
 }
